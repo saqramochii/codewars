@@ -17,10 +17,6 @@ Read more here: https://docs.codewars.com/gamification/ranks/
 - 7 Kyu: 1
 - 6 Kyu: 7
 - 5 Kyu: 2
-- 4 Kyu: 0
-- 3 Kyu: 0
-- 2 Kyu: 0
-- 1 Kyu: 0
 
 ## Table of contents
 ### Programming Languages
